@@ -1,4 +1,4 @@
-# Casino Nights Passport — privacy & support site
+# North Fork Mono Casino Nights - privacy & support site
 
 One static page for GitHub Pages. No build step, no dependencies.
 
@@ -28,7 +28,7 @@ assets/screens/*.jpg    five in-app screens, rectified from the mockups
 
 The name appears in `index.html` only — `<title>`, the two `.brand` blocks,
 the Open Graph tags and section 05 of the policy. Find & replace
-`Casino Nights Passport` and you are done.
+`North Fork Mono Casino Nights`and you are done.
 
 ## Before you submit — check the policy against the real build
 
